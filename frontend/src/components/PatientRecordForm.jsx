@@ -12,7 +12,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { toast } from 'sonner';
-import { ArrowLeft, Save, CalendarIcon, Trash2 } from 'lucide-react';
+import { ArrowLeft, Save, CalendarIcon, Trash2, Plus } from 'lucide-react';
 import { format } from 'date-fns';
 import { v4 as uuidv4 } from 'uuid';
 import { savePatient, getPatientById, getBookingById, addToSyncQueue, deletePatient } from '@/lib/storage';
